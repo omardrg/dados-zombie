@@ -13,6 +13,6 @@ Si quieres borrar a todos los jugadores y empezar de nuevo, pulsa en el botón d
 
 Se puede alternar en el modo día o noche con el botón **Color** de la **Configuración**
 
-Puedes ver la demo [aquí](https://ominis.es/apps/dados-zombie/)
+Puedes ver la demo [aquí](https://onaweb.es/apps/dados-zombie/)
 
 
