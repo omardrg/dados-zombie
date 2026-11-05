@@ -18,6 +18,10 @@
             background-attachment:fixed;
             background-position:center center;
         }
+        [data-valor]>.fa {
+           font-family: var(--bs-body-font-family);
+           font-weight: var(--bs-body-font-weight);
+        }
     </style>
 
     <title>Dados Zombie</title>
@@ -25,7 +29,7 @@
     <!-- metas para converir la web en una app -->
     <meta name="apple-mobile-web-app-capable" content="yes"> <!-- quitar la barra de navegación en apple -->
     <meta name="mobile-web-app-capable" content="yes"> <!-- quitar la barra de navegación en el resto de dispositivos -->
-    <meta name="apple-mobile-web-app-title" content="DEMO APP 01"> <!-- Texto del icono que aparece bajo el icono de la web en apple -->
+    <meta name="apple-mobile-web-app-title" content="Dados Zombie"> <!-- Texto del icono que aparece bajo el icono de la web en apple -->
 
     <link rel="shortcut icon" sizes="16x16" href="./media/16.png">
     <link rel="shortcut icon" sizes="196x196" href="./media/196.png">
@@ -90,13 +94,37 @@
                 <span class="d-inline-block mx-auto">Color</span>
             </button>
             <hr>
+            <p class="text-center fst-italic fw-light">v3.0</p>
         </div>
     </div>
     <div id="listaJugadores" class="container-fluid"></div>
-
+    <!-- Modal -->
+    <div class="modal fade" id="teclas" tabindex="-1" aria-hidden="true" data-jugador="">
+        <div class="modal-dialog modal-dialog-centered modal-sm">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="alert alert-dark text-center" role="alert" id="teclasPantalla"></div>
+                    <div class="row g-3 justify-content-center">
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="1"><i class="fa fa-fw">1</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="2"><i class="fa fa-fw">2</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="3"><i class="fa fa-fw">3</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="4"><i class="fa fa-fw">4</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="5"><i class="fa fa-fw">5</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="6"><i class="fa fa-fw">6</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="7"><i class="fa fa-fw">7</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="8"><i class="fa fa-fw">8</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="9"><i class="fa fa-fw">9</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-danger btn-lg btn-borrar"><i class="fas fa-backspace fa-fw"></i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-secondary btn-lg" data-valor="0"><i class="fa fa-fw">0</i></button></div>
+                        <div class="col-4 text-center"><button type="button" class="btn btn-danger btn-lg btn-cerrar"><i class="fas fa-check fa-fw"></i></button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="dados-zombie.js"></script>
+    <script src="dados-zombie.js?v3.0"></script>
 </body>
 </html>
